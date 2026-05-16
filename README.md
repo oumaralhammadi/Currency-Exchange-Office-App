@@ -86,7 +86,7 @@ Generate financial and transaction reports for better business analysis.
 
 ## Reports Screen
 
-![Reports Screen](./images/reports-screen.png)
+<img src="./images/reports" width="30%" alt="reports">
 
 ---
 
